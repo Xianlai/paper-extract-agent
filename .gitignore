@@ -1,0 +1,13 @@
+# Claude Code — 仅提交团队共享的 settings.json，其他全部本地
+.claude/*
+!.claude/settings.json
+.DS_Store
+
+# 论文数据（原文 + 分析文档，均在 papers/ 子目录下）
+papers/
+
+# 训练语料（生成产物）
+data/training_corpus.json
+
+# 临时数据
+/tmp/

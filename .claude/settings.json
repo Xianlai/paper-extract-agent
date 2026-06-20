@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "WebSearch",
+      "WebFetch",
+      "Bash(awk *)",
+      "Bash(xxd)",
+      "Bash(grep *)",
+      "Bash(echo *)",
+      "Bash(find *)",
+      "Bash(wc *)",
+      "Bash(jq *)",
+      "Bash(mkdir *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git status *)",
+      "Bash(git mv *)",
+      "Write(papers/*)",
+      "Edit(papers/*)",
+      "Write(.claude/*)",
+      "Edit(.claude/*)",
+      "Skill(paper-deep-read)",
+      "Skill(update-config)",
+      "Read"
+    ]
+  }
+}
